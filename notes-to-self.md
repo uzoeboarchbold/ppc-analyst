@@ -41,5 +41,10 @@ Running log of lessons so future runs are faster and more accurate.
 ## Report bookkeeping
 - 2-day report: previous report to compare = `reports/ppc-2day-latest.md`.
 - Save `reports/ppc-2day-latest.md` (overwrite) + dated `reports/ppc-2day-YYYY-MM-DD.md`, commit.
-- Google Drive folder name: **"PPC Reports"**. Email to uzoebo.archbold@gmail.com.
+- Google Drive folder name: **"PPC Reports"** (id `1lm39VQ4yqDL0bfEEjl0X4E7w1nTeHzKo`). Upload works.
+- **EMAIL STEP BLOCKED:** Gmail connector is connected at the org level but **`enabledInChat: false`**
+  for these automated sessions, so no Gmail tool loads and the report can't be emailed from here.
+  `ListConnectors` shows it; `ToolSearch` for Gmail returns nothing. To fix: enable the Gmail
+  connector's tools for this chat/automation in claude.ai connector settings. Until then, delivery
+  is via repo + Google Drive only, and the run should notify the user instead of emailing.
 - First run was 2026-11-28 → no prior 2-day report existed, so no comparison baseline.
