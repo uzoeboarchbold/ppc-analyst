@@ -24,5 +24,10 @@ Keep this updated every run with anything that will help future runs.
 - Search-term report: reportTypeId `spSearchTerm`, groupBy `searchTerm`.
 - ACOS/ROAS are not pulled directly here — compute: ACOS = cost/sales, ROAS = sales/cost. Attribution window used: 7-day (purchases7d/sales7d).
 
+## Gotcha: email step cannot run in this session
+- STEP 4 asks to email the report. The **Gmail connector is connected at the org level but `enabledInChat: false`** for this automated session, so no Gmail/send tools load here and the email cannot be sent automatically.
+- There is no SMTP egress and no other email tool available either.
+- Workaround used: saved to repo + uploaded to the "PPC Reports" Google Drive folder, and notified the owner. The owner can enable the Gmail connector's tools for the scheduled session (claude.ai connector settings) to allow emailing in future runs.
+
 ## Observations log
 - 2026-11-29 (2-day report, window Nov 25–26): Account essentially DORMANT. Only 5 impressions total across 7 campaigns, 0 clicks, $0 spend, 0 sales. Most campaigns got 0 impressions. Likely cause: bids too low to win placements, or recently-built structure not yet gaining traction. Flagged to owner. No prior 2-day report existed (first run).

@@ -5,7 +5,9 @@
 **Report generated:** 29 November 2026
 **Product advertised:** ASIN B0FXW3GW5F — cat deterrent spray / pet odor eliminator (SKU 6K-PZMX-MTDZ)
 
-> **Note on setup:** The configured `AMZ_PROFILE_ID` held an application ID rather than a numeric Amazon profile ID, so it matched no account. This run auto-selected the active US ad profile (the one with a real daily budget) and pulled the data correctly. No numbers were invented. A fix has been logged for future runs.
+> **Note on setup (two items for a one-time fix):**
+> 1. **Profile ID:** The configured `AMZ_PROFILE_ID` held an application ID rather than a numeric Amazon profile ID, so it matched no account. This run auto-selected the active US ad profile (the one with a real daily budget) and pulled the data correctly. No numbers were invented.
+> 2. **Email delivery:** This report could not be emailed automatically — the Gmail connector is connected but its tools are not enabled for this scheduled session. The report was saved to the repo and uploaded to the "PPC Reports" Google Drive folder instead. Enabling the Gmail connector's tools for the scheduled session will restore automatic emailing.
 
 ---
 
