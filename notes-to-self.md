@@ -39,6 +39,14 @@ Living memory for the automated PPC reporting runs. Read this first every run an
 - Email to uzoebo.archbold@gmail.com, subject "PPC 2-Day Report — [dates]".
 - Compare against the previous 2-day report (the prior dated file). First report was 2026-11-30 (no prior to compare).
 
+## Email delivery — BLOCKED (2026-11-30)
+- The Gmail connector is **connected** at the org level but its tools are **not enabled in this chat/session** (`enabledInChat: false`), and no Gmail send tool can be loaded here. So the automated run **cannot send the email**.
+- Report is still delivered via: committed to repo + uploaded to Google Drive "PPC Reports" folder. The user is notified via push notification each run until email is fixed.
+- Fix: enable the Gmail connector's tools for this session/automation (in claude.ai connector settings, allow the Gmail tools in chat), then this step can send to uzoebo.archbold@gmail.com with subject "PPC 2-Day Report — [dates]".
+
+## Google Drive
+- "PPC Reports" folder id: `1lm39VQ4yqDL0bfEEjl0X4E7w1nTeHzKo` (canAddChildren=true). Upload with create_file, contentMimeType text/markdown, disableConversionToGoogleType=true. Use a file-reference base64Content (`sha256:<hex>:<abs path>`) to avoid re-pasting. update_file is metadata-only — it does NOT change content.
+
 ## Gotchas
 - Don't print secret values/prefixes — the sandbox blocks it anyway. Diagnose via HTTP status + error messages only.
 - `${#v}` in bash measures the variable NAME length if you pass the name, not the value — don't trust that for "is the credential real" checks. Make a real API call instead.
