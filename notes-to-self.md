@@ -26,5 +26,11 @@ Running log of lessons so future runs are smoother. Newest first.
   0 clicks, $0 spend, $0 sales. With 0 clicks there are NO search terms / wasted spend / keyword
   opportunities to report — say so plainly rather than padding.
 - **Report locations:** reports/ppc-2day-latest.md + reports/ppc-2day-[YYYY-MM-DD].md.
-  Google Drive folder "PPC Reports". Email to uzoebo.archbold@gmail.com.
+  Google Drive folder "PPC Reports" (id 1lm39VQ4yqDL0bfEEjl0X4E7w1nTeHzKo) — upload works.
+- **EMAIL CANNOT BE SENT from this session.** The Gmail connector is connected at the org level
+  but `enabledInChat: false` (its tools are not loaded here), and no email/SMTP tool is available.
+  So the "email to uzoebo.archbold@gmail.com" step fails every run until Gmail's tools are enabled
+  for this scheduled session (claude.ai connector settings → allow Gmail tools in automations).
+  Workaround used: report is still committed to the repo and uploaded to Drive; the run then sends
+  a push notification instead of the email. Nothing to retry at API level — this is a permissions gap.
 - **Previous report of this type:** none yet — this run is the baseline.

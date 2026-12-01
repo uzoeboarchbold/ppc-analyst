@@ -15,6 +15,11 @@
    I worked around it by looking up the account's real profiles and using the **US** profile
    (the only one with any campaigns). CA and MX profiles exist but have no campaigns. Worth fixing
    the setting when convenient, but it did **not** stop this report from running.
+3. **This report was NOT emailed.** It is saved in the repo (`reports/`) and uploaded to the
+   Google Drive folder "PPC Reports", but the automatic email to uzoebo.archbold@gmail.com could
+   not be sent: the Gmail connector is connected but its tools are not enabled for this automated
+   session. To get emailed delivery, enable the Gmail connector's tools for this scheduled task in
+   your claude.ai connector settings. Until then, read the report in Drive or the repo.
 
 ---
 
