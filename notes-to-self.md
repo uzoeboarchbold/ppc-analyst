@@ -43,8 +43,15 @@ Memory for the automated PPC reporting routine. Read this first on every run and
 
 ## Delivery
 - Reports folder: `reports/`. Save `ppc-2day-latest.md` (overwrite) + dated `ppc-2day-YYYY-MM-DD.md`. Commit.
-- Google Drive: upload same file into folder named "PPC Reports" (Google-Drive MCP: create_file with parent folder id; search_files to find the folder).
-- Email to uzoebo.archbold@gmail.com, subject `PPC 2-Day Report — [dates]`. (Need an email tool/MCP — check what's available; if none, note it in the report and here.)
+- Google Drive: upload same file into folder "PPC Reports" = folder id **`1lm39VQ4yqDL0bfEEjl0X4E7w1nTeHzKo`**
+  (owned by uzoebo.archbold@gmail.com, canAddChildren=true). Use Google-Drive `create_file` with
+  `base64Content` = `sha256:<hash>:<abs path>`, contentMimeType `text/markdown`, disableConversionToGoogleType=true.
+  Confirmed working on 2026-12-02.
+- Email to uzoebo.archbold@gmail.com, subject `PPC 2-Day Report — [dates]`.
+  **CONFIRMED: no email tool is enabled in this session.** The Gmail connector exists at org level but is
+  `enabledInChat: false`, and no gmail send/draft tool is loadable. Cannot auto-email. State this in the
+  report's top note each run until the Gmail connector is enabled for the session. A PushNotification to
+  the owner is the available alternative for alerting.
 
 ## Open TODOs for future runs
 - [ ] Ask owner to fix the `AMZ_PROFILE_ID` env var to `26765323558215` (US) so scope resolution is clean.
