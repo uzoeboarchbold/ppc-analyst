@@ -39,8 +39,15 @@ Lessons learned across runs. Read this first every run and apply.
 ## Files / delivery
 - Reports folder: `reports/`. Overwrite `ppc-2day-latest.md`; dated copy `ppc-2day-[run-date].md`.
 - Compare against previous `reports/ppc-2day-latest.md` (the one being overwritten).
-- Google Drive folder for upload: **"PPC Reports"**.
+- Google Drive folder for upload: **"PPC Reports"** (id `1lm39VQ4yqDL0bfEEjl0X4E7w1nTeHzKo`).
+  Upload works via `create_file` with a `sha256:<hash>:<abspath>` file reference, mimeType text/markdown,
+  disableConversionToGoogleType=true.
 - Email recipient: uzoebo.archbold@gmail.com.
+- **EMAIL CANNOT BE SENT from this session.** The Gmail connector is connected at the org level but
+  its tools are `enabledInChat: false`, and there is no email/send tool available to this run (ToolSearch
+  for gmail/send finds nothing). **Action for user:** enable the Gmail connector's tools for Claude Code
+  sessions in claude.ai connector settings so future runs can email the report. Until then, the report is
+  still saved to the repo and uploaded to the "PPC Reports" Drive folder.
 
 ## Run history
 - 2026-12-03: FIRST RUN. Window Nov 29–30. Fixed the profile-ID misconfig by selecting US.
