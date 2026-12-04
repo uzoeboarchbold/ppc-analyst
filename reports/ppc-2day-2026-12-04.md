@@ -6,7 +6,7 @@
 **Currency:** USD
 
 > **Read me first — two operational notes (not data problems):**
-> 1. **Delivery:** This report was saved to the repo and uploaded to the "PPC Reports" Google Drive folder. It could **not** be emailed: this automated session has no email/Gmail tool connected. As a workaround the Drive file has been shared with uzoebo.archbold@gmail.com, which sends a Google notification to that inbox. To get a proper emailed copy with the requested subject line, a Gmail connector needs to be added to the session. (Logged for future runs.)
+> 1. **Delivery:** This report was saved to the repo and uploaded to your "PPC Reports" Google Drive folder (https://drive.google.com/drive/folders/1lm39VQ4yqDL0bfEEjl0X4E7w1nTeHzKo). It could **not** be emailed: this automated session has no email/Gmail tool connected, so the "email to uzoebo.archbold@gmail.com" step could not be completed. To enable emailed delivery with the requested subject line, add a Gmail connector to the session. (Logged in notes-to-self for future runs.)
 > 2. **Credentials:** The `AMZ_PROFILE_ID` environment variable holds an application ID (`amzn1.application.…`), not a numeric advertising profile ID, so it can't be used directly. I resolved the real profiles from the Ads API and found the active market is **US** (profile `26765323558215`). The CA and MX profiles had zero Sponsored Products activity in this window. No numbers were invented.
 
 ---

@@ -53,10 +53,11 @@ Lessons learned, newest insights kept at top. Read this before every run.
 - Google Drive: upload to folder "PPC Reports" (create if missing). Drive
   connector available (mcp__Google-Drive__*).
 - **EMAIL: no Gmail/email tool is connected to this session.** Cannot send the
-  requested email directly. Workaround used: share the Drive file with
-  uzoebo.archbold@gmail.com so Google emails a notification. If a proper
-  emailed report is required, a Gmail connector must be added. State this
-  limitation at the top of each report until resolved.
+  requested email. NOTE: the Drive connector acts AS the user, so uploaded
+  files are already owned by uzoebo.archbold@gmail.com — "sharing with the
+  user" does nothing and sends no notification. Until a Gmail connector is
+  added, the email step cannot be done; state this limitation at the top of
+  each report and surface it in the run's push notification.
 
 ## Previous reports
 - Compare each 2-day report against the prior `ppc-2day-*` report. The
