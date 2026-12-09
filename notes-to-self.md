@@ -34,6 +34,18 @@ This file is my memory across runs. Read it first, update it at the end of every
 - 2-day report = the 2 full days ending 48h before run time.
 - Run 2026-12-09 23:09 UTC → window = 2026-12-05 and 2026-12-06.
 
+## Email delivery — BLOCKED in scheduled runs (2026-12-09)
+- The report must be emailed to uzoebo.archbold@gmail.com, but the **Gmail connector is
+  `enabledInChat: false`** in this scheduled session, so no Gmail tool loads and I CANNOT
+  send email automatically. The connector IS connected at the org level — it just isn't
+  turned on for automated chat/sessions.
+- FIX (user action): in claude.ai connector settings, enable the Gmail connector's tools
+  for this session/automation so future runs can email. Until then, the report is delivered
+  via the repo + the Google Drive "PPC Reports" folder only, and the run notifies by push.
+- Google Drive upload WORKS: folder "PPC Reports" id `1lm39VQ4yqDL0bfEEjl0X4E7w1nTeHzKo`
+  (user owns it, canAddChildren=true). Upload with create_file, contentMimeType text/markdown,
+  disableConversionToGoogleType=true.
+
 ## Secrets / auto-mode
 - The auto-mode classifier BLOCKS echoing env vars (even presence/length) in the shell.
   Don't `echo $AMZ_*`. Use them only inside scripts that print derived results, never the raw values.
