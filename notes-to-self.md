@@ -44,3 +44,14 @@ Living memory for automated PPC report runs. Read this first every run and apply
 - Google Drive: upload same report into folder named **"PPC Reports"**.
 - Email to uzoebo.archbold@gmail.com, subject `PPC 2-Day Report — [dates]`.
 - Compare each run against the previous report **of the same type** (2-day vs 2-day).
+
+## KNOWN BLOCKER — email delivery (as of 2026-12-14)
+- The **Gmail connector is installed/connected at org level but NOT enabled in this scheduled
+  session** (`enabledInChat: false`), and no Gmail send tool can be loaded here. So the final
+  "email the report" step **cannot be completed automatically** from this run.
+- `ListConnectors` confirms: Gmail connected=true, enabledInChat=false. I can't enable it
+  myself — the user must enable the Gmail connector's tools for this session/scheduled task
+  (claude.ai connector settings) for emailing to work.
+- Workaround in place: report is committed to the repo AND uploaded to the Drive "PPC Reports"
+  folder, so it's always retrievable even when email can't send. Future runs: still attempt to
+  find a Gmail tool; if absent, skip email, note it in the report, and flag it to the user.

@@ -77,3 +77,14 @@ the next 2-day run will compare against it.
 | ROAS | 0.00 | — | — | — |
 
 *Baseline established 2026-12-14. Improvement/worsening comparison will appear from the next run.*
+
+---
+
+## Delivery note
+
+This report was committed to the repo (`reports/`) and uploaded to the Google Drive folder
+**"PPC Reports"**. The automatic **email could not be sent**: the Gmail connector is connected
+to your account but its tools are **not enabled in this scheduled session**, and this run has no
+way to turn them on. To get these reports emailed automatically, enable the Gmail connector's
+tools for this scheduled task in your claude.ai connector settings. The report is always
+available in the repo and in Drive regardless.
