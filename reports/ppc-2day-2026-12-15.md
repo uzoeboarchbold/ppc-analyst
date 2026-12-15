@@ -11,6 +11,11 @@
 > the correct **US (USD)** profile (`26765323558215`) so the report could run. Please
 > update `AMZ_PROFILE_ID` to `26765323558215` to remove this fallback. Nothing was
 > invented — all numbers below are live from the Amazon Ads API.
+>
+> **Delivery note:** The automated email step could not run — the Gmail connector's
+> tools are not enabled in this scheduled session, so no email was sent. This report is
+> saved in the repo and uploaded to the Google Drive "PPC Reports" folder. To receive
+> these by email automatically, enable the Gmail connector for this scheduled task.
 
 ---
 

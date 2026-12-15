@@ -39,6 +39,14 @@ Running log of lessons so each run is a little smarter. Newest at top.
 
 ## Delivery
 - Save to `reports/ppc-2day-latest.md` (overwrite) + `reports/ppc-2day-YYYY-MM-DD.md`.
-- Commit on branch `claude/great-hopper-kk95n8`.
-- Upload same file to Google Drive folder "PPC Reports".
-- Email to uzoebo.archbold@gmail.com, subject "PPC 2-Day Report — [dates]".
+- Commit on branch `claude/great-hopper-kk95n8`. (Dated copy named by run date.)
+- Upload same file to Google Drive folder "PPC Reports" — folder id
+  `1lm39VQ4yqDL0bfEEjl0X4E7w1nTeHzKo` (canAddChildren=true). Use `create_file` with a
+  sha256 file-reference in base64Content + `disableConversionToGoogleType: true` to keep
+  it as a .md file. WORKS.
+- **EMAIL BLOCKED**: the Gmail connector is installed + connected at org level but its
+  tools are **not enabled in this scheduled session** (`enabledInChat: false`), and a
+  scheduled run can't enable a connector. So the email step could NOT run this time.
+  No email tool (gmail/smtp) is reachable from here. Reported via PushNotification.
+  **TODO for owner**: enable the Gmail connector's tools for this scheduled task so
+  future runs can email the report. Until then, the report is delivered via repo + Drive.
