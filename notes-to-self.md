@@ -31,6 +31,17 @@ Running log of lessons so future runs are smoother. Newest notes at top.
   Valid sales/purchase columns: sales7d, purchases7d, cost, costPerClick,
   clickThroughRate, impressions, clicks, topOfSearchImpressionShare.
 
+## Delivery status / blockers (2026-12-16)
+- **EMAIL COULD NOT BE SENT.** The Gmail connector is connected at the account level
+  but `enabledInChat: false` for this session, so no Gmail/send-email tool is loaded.
+  There is no other email tool available. To fix: enable the Gmail connector's tools
+  for the scheduled-task session (claude.ai connector settings), or add an email-capable
+  connector/tool. Until then, the report is delivered via repo commit + Google Drive only.
+- Google Drive upload WORKS: folder "PPC Reports" id 1lm39VQ4yqDL0bfEEjl0X4E7w1nTeHzKo.
+  Note: Drive `update_file` only edits metadata, not content. To change a file's content,
+  trash it and re-create with create_file (textContent or base64Content), or just upload
+  a fresh dated copy each run (dated filenames avoid clobbering anyway).
+
 ## Report mechanics
 - Data lag: end the window 48h before run time; 2-day report covers the 2 full days
   ending there. (Run 2026-12-16 23:03 UTC -> covered Dec 12-13, 2026.)
