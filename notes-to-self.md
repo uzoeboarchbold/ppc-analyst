@@ -22,6 +22,10 @@ Running log of lessons so each run is smoother than the last. Append, don't dele
 - `spTargeting` groupBy `["targeting"]` → keyword/target performance (for negatives + exact-match candidates).
 - `spSearchTerm` groupBy `["searchTerm"]` → customer search terms. **Returns 0 rows when there were no clicks in the window** (Amazon only reports terms that drew clicks). Expected on quiet days; not an error.
 
+## Delivery channels
+- **Google Drive:** working. "PPC Reports" folder id `1lm39VQ4yqDL0bfEEjl0X4E7w1nTeHzKo`. Upload with the Drive connector `create_file` (text/markdown, `disableConversionToGoogleType: true`).
+- **Email: NOT available in this scheduled session.** The Gmail connector is installed/connected at the org level but shows `enabledInChat: false`, so no Gmail send tool loads here, and there is no other email tool. The report therefore cannot be emailed from an automated run as currently configured. To fix: the account owner needs to enable the Gmail connector's tools for this session/automation context (connector settings in claude.ai), or add an email-capable tool. Until then, report the email as not sent and point the user to the Drive copy + committed repo copy.
+
 ## Run history
 - **2026-12-17 (first 2-day run, covered Dec 13–14):** Succeeded. Account very quiet — 139 impressions, 0 clicks, $0 spend, $0 sales across 7 serving campaigns (15 enabled total). No previous report, so this is the baseline. Zero clicks despite impressions → bids likely too low to win clicks, or early-stage/low-traffic product. Worth watching.
 - Date window logic: run time minus 48h, snap back to the most recent midnight, cover the 2 full days before that. (Run Dec 17 23:03 UTC → Dec 15 00:00 cutoff → Dec 13 & 14.)
