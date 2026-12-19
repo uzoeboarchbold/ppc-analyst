@@ -43,6 +43,16 @@ This file is my running memory across runs. Read it first, append lessons learne
 - spSearchTerm report returns 0 rows when there were no clicks (no search terms to show).
 - Report scripts live in scratchpad: token_test.py, pull_reports.py, pull_campaigns.py.
 
+## DELIVERY CHANNELS
+- Google Drive "PPC Reports" folder: id `1lm39VQ4yqDL0bfEEjl0X4E7w1nTeHzKo` (canAddChildren=true).
+  Upload via create_file with parentId=that, contentMimeType text/markdown,
+  disableConversionToGoogleType=true. WORKS.
+- **EMAIL: NO email/Gmail tool is connected in this environment.** Cannot send the
+  report by email automatically. Searched tools — only Google-Drive connector exists.
+  Each run: deliver via Drive + repo, and tell the user email couldn't be sent and that
+  they should connect a Gmail/email connector (or I can share the Drive file to their
+  address instead). Do NOT claim email was sent.
+
 ## Run log
 - 2026-12-19: FIRST RUN. Covered Dec 15-16, 2026 (US profile). Account DORMANT:
   86 impressions, 0 clicks, $0 spend, $0 sales across 6 SP campaigns. No prior 2-day
