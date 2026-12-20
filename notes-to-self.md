@@ -45,8 +45,18 @@ Running log of lessons so future runs are faster and more reliable.
 - Reports folder: `reports/`. Save `ppc-2day-latest.md` (overwrite) and a
   dated copy `ppc-2day-YYYY-MM-DD.md`. Commit on branch
   `claude/great-hopper-7438m3`.
-- Also upload to Google Drive folder "PPC Reports" and email to
-  uzoebo.archbold@gmail.com.
+- Google Drive: upload to folder "PPC Reports"
+  (folder ID `1lm39VQ4yqDL0bfEEjl0X4E7w1nTeHzKo`). WORKS via the Drive
+  connector's `create_file` (textContent, contentMimeType text/markdown,
+  disableConversionToGoogleType=true).
+- **EMAIL step cannot be done from this session.** The Gmail connector is
+  installed/connected at org level but `enabledInChat: false`, so its tools
+  are NOT loaded here — and its scope is only draft/summarize/search, not
+  "send a new message". There is no SMTP/email send tool either. Each run
+  should flag this to the user via PushNotification until either the Gmail
+  connector is enabled in the session (and supports sending) or another email
+  method is provided. Report delivery is covered by the repo commit + Drive
+  upload in the meantime.
 - Date window: 2 full days ending at the midnight at/before the 48h-ago mark.
   Run Sun Dec 20 → covered Dec 16 & Dec 17.
 
