@@ -48,5 +48,12 @@ Running log of lessons so each run goes smoother. Newest first.
   days before that point. Run 2026-12-23 23:03 UTC → window Dec 19–20.
 - Dated report file named by RUN date: `ppc-2day-2026-12-23.md`.
 - Reports folder didn't exist on first run; create it.
-- Google Drive folder is 'PPC Reports'; email goes to the account owner with
-  subject `PPC 2-Day Report — [dates]`.
+- Google Drive folder 'PPC Reports' exists
+  (id `1lm39VQ4yqDL0bfEEjl0X4E7w1nTeHzKo`) and I can add files to it.
+  Upload worked via `create_file` (contentMimeType `text/markdown`,
+  `disableConversionToGoogleType: true`) so it stays a `.md` file.
+- **EMAIL CANNOT BE SENT.** There is NO email/Gmail connector in this
+  session — only Google-Drive and Claude artifacts. STEP 4's "email it to
+  uzoebo.archbold@gmail.com" could not be completed. The user needs to add
+  a Gmail/email connector/integration if they want the email leg to work.
+  Until then, the report is delivered via the repo + Google Drive only.
