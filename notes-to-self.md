@@ -27,5 +27,9 @@ Running notes so each automated run gets smarter. Append lessons; don't delete u
 - Compare against the previous ppc-2day-*.md (by filename date). First run (this one) has no prior → note "no prior report".
 - Deliver: commit to branch `claude/great-hopper-e4wzgf`, upload to Google Drive folder "PPC Reports", email uzoebo.archbold@gmail.com.
 
+## Delivery channels
+- **Google Drive upload WORKS.** "PPC Reports" folder ID = `1lm39VQ4yqDL0bfEEjl0X4E7w1nTeHzKo` (owner uzoebo.archbold@gmail.com, canAddChildren=true). Upload with `create_file`, parentId = that folder, contentMimeType text/markdown, disableConversionToGoogleType=true.
+- **EMAIL CANNOT BE SENT from this automated session.** The Gmail connector is connected at the org level but its tools are NOT loaded in this session (`enabledInChat: false`), and no mcp__Gmail__ / email send tool is available via ToolSearch. So STEP 4's "email it to uzoebo.archbold@gmail.com" cannot be completed hands-off. Report is still delivered via the repo commit + Google Drive. Each run should flag the un-sent email to the user via PushNotification. To fix permanently, the user needs to enable the Gmail connector's tools for the environment/session that runs this scheduled task (e.g. make its tools available to automated runs), or provide an SMTP/email-send method via env vars.
+
 ## Run history
-- 2026-12-26: First run. Window Dec 22–23. Set up everything above.
+- 2026-12-26: First run. Window Dec 22–23. Set up everything above. Report committed + uploaded to Drive. Email NOT sent (no Gmail tool in session — see Delivery channels).

@@ -11,6 +11,8 @@
 ### Note on setup (plain English)
 The `AMZ_PROFILE_ID` provided to this task was not a usable profile ID — it held a 50-character `amzn…` account identifier, which the Amazon Ads API rejects ("profile ID required"). I resolved the correct profile automatically from the account's profile list. Of the three marketplaces on this account (US, Canada, Mexico), only **US** is active (54 campaigns; Canada and Mexico have none), so this report uses the US profile. No numbers were invented. A fix note has been added to `notes-to-self.md` so future runs handle this automatically.
 
+**Email delivery:** This report was saved to the repo and uploaded to the Google Drive "PPC Reports" folder, but it could **not** be emailed automatically — the Gmail connector's tools are not available to this scheduled session, so there is no way to send mail hands-off. To receive these by email, the Gmail tools need to be enabled for the automated environment that runs this task.
+
 ---
 
 ## Part A — Data table (by campaign)
