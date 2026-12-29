@@ -42,6 +42,16 @@ Running log of lessons so future runs are faster and more reliable.
   $0 sales. $40/day budget went unspent. Watch whether this persists (campaigns paused
   or bids too low) — if it continues it's worth flagging to the owner.
 
+## Delivery (Drive + email)
+- Google Drive "PPC Reports" folder ID = `1lm39VQ4yqDL0bfEEjl0X4E7w1nTeHzKo`. Upload with
+  create_file, parentId = that, contentMimeType text/markdown, disableConversionToGoogleType=true.
+- **EMAIL BLOCKED (2026-12-29):** Gmail connector is connected at the org level but
+  `enabledInChat:false` for this scheduled session, and no gmail/email send tool is
+  exposed (ToolSearch for gmail/email/smtp finds nothing). So the automated email step
+  CANNOT run from here. Fix: the account owner must enable the Gmail connector's tools for
+  this automation/session in claude.ai connector settings. Until then, skip email, note it
+  in the report delivery, and flag it in the push notification. Don't waste time retrying.
+
 ## Reports folder
 - Save `reports/ppc-2day-latest.md` (overwrite) + dated `reports/ppc-2day-YYYY-MM-DD.md`.
 - Previous-report comparison: find the most recent dated `ppc-2day-*.md` before today.
