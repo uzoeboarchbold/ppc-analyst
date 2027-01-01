@@ -35,6 +35,11 @@ Running log of lessons so future runs are faster and more reliable. Newest notes
 - Save to repo `reports/`, commit on branch `claude/great-hopper-1gvn31`.
 - Upload same report to Google Drive folder "PPC Reports".
 - Email to uzoebo.archbold@gmail.com, subject "PPC 2-Day Report — [dates]".
+  **BLOCKED (2027-01-01):** the Gmail connector is installed/connected at the org level but is
+  `enabledInChat: false` in these automated runs, so no Gmail send/draft tool is available here and
+  the email could NOT be sent. Drive upload + repo commit still work. To enable email, the Gmail
+  connector's tools need to be turned on for this session/routine (and note its stated capability is
+  "draft replies", which may not allow sending). Until then, skip email gracefully and report it.
 
 ## History
 - 2027-01-01: First run. US account was effectively idle for 28–29 Dec (88 impressions, 0 clicks,
